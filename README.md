@@ -22,3 +22,13 @@ python chatnoirwbd.py
 ## Extending knowledge
 
 Add rows to `knowledge.csv`. The `question` column holds keywords or sample phrases; the `answer` column is the reply. Click **Reload CSV** after editing by hand.
+
+## Tests
+
+Feature tests live in `tests/` (offline checks, maths, retrieval, built-ins, knowledge base and Teach mode, GUI):
+
+```bash
+python -m unittest discover -s tests -t . -v
+```
+
+The original suite still runs with `python -m unittest -v test_chatnoir`. GUI tests are skipped automatically when no display is available.
