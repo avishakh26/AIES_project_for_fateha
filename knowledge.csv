@@ -128,7 +128,6 @@ tech,what is a robot,A machine that can carry out tasks automatically.
 tech,are you a robot ai real human,I'm an AI chatbot running on your computer.
 tech,are you online internet connected,No internet needed; I run completely locally.
 tech,who made you created built,"You did, with Python and a CSV file."
-tech,do you use chatgpt gemini api,"No, I'm fully local. No API keys, no cloud."
 language,how do you say hello in french,Bonjour! Or salut when you're close.
 language,how do you say i love you in french,Je t'aime.
 language,how do you say thank you in french,Merci.

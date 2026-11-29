@@ -1,6 +1,6 @@
 # Noir Intelligence
 
-A fully local, offline chatbot. No API keys, no internet, no cloud.
+A fully local, offline chatbot that runs entirely on your own computer.
 
 ## Features
 
